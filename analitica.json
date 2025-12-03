@@ -1,3 +1,5 @@
 {
-  "content": "Análise de Sangue - Resultados Laboratorio. Paciente: Juan Pérez. Hemoglobina: 14.5 g/dL (normal), Colesterol total: 195 mg/dL (normal), Glucosa en ayunas: 92 mg/dL (normal), Triglicéridos: 140 mg/dL (normal). Recomendacións: Mantén dieta equilibrada e exercicio regular. Data: 01/12/2025."
+  "analitica_sangue": "Control básico",
+  "hemoglobina": "14.2 g/dL",
+  "glucosa": "92 mg/dL"
 }
