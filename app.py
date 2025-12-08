@@ -1,4 +1,4 @@
-import gradio as gr
+import gradio as gr 
 import chromadb
 import uuid
 import json
@@ -54,10 +54,6 @@ def subir_ficheros(files):
             print(f"Erro lendo {f}: {e}")
             continue
 
-    print("\n===== DOCUMENTOS DESPOIS DE SUBIR =====")
-    print(collection.get(include=["documents", "metadatas"]))
-    print("========================================\n")
-
     return f"{contador} documentos subidos."
 
 
@@ -91,9 +87,9 @@ with gr.Blocks() as demo:
         status = gr.Textbox(interactive=False)
         btn_subir.click(subir_ficheros, uploader, status)
 
-    with gr.Tab("Consulta"):
+    with gr.Tab("Preguntas"):
         gr.Markdown("### Introduce unha pregunta e verás o documento máis relevante")
-        text_query = gr.Textbox(placeholder="Escribe a túa pregunta aquí...")
+        text_query = gr.Textbox(placeholder="Escribe a túa pregunta aquí")
         btn_buscar = gr.Button("Buscar")
         output = gr.Textbox(lines=12)
         btn_buscar.click(consulta_semantica, text_query, output)
